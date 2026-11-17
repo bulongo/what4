@@ -1,18 +1,18 @@
 [
     {
-        "body": "something new",
+        "body": "something to do",
         "completed": false
     },
     {
-        "body": "find a baddie",
+        "body": "Go back to Django and create a note taking app like obsidian.",
         "completed": false
     },
     {
-        "body": "add something else here",
+        "body": "Have breakfast",
         "completed": false
     },
     {
-        "body": "bitch ass nigga",
+        "body": "Fuck Nats",
         "completed": false
     }
 ]

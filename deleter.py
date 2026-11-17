@@ -11,6 +11,12 @@ def deleter(Tasks):
     all_tasks.remove(all_tasks[task_number - 1])
     with open("tasks.json", "w", encoding="utf-8") as f:
         json.dump(all_tasks,f,indent=4)
-    print(f"Your new tasks are now {all_tasks}")
-
-
+    print(f"Tasks updated")
+    show_tasks(Tasks)
+    back_to_app = input("Would you like to continue(y) or quit(n)?: ")
+    if(back_to_app == "y" or back_to_app == "Y"):
+        from action_selector import action_selector
+        action_selector(Tasks)
+    else:
+        from functions.exiter import exiter
+        exiter()
