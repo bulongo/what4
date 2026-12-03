@@ -1,3 +1,4 @@
+import sys
 from load_tasks import load_tasks
 from adder import adder
 
@@ -33,3 +34,6 @@ def show_tasks(Tasks):
         print("##############################")
         print("")
 
+if(sys.argv[1] == "show"):
+    Tasks = []
+    show_tasks(Tasks)

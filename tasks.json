@@ -1,18 +1,18 @@
 [
     {
-        "body": "something to do",
-        "completed": false
-    },
-    {
         "body": "Go back to Django and create a note taking app like obsidian.",
         "completed": false
     },
     {
-        "body": "Have breakfast",
+        "body": "Fuck Nats",
         "completed": false
     },
     {
-        "body": "Fuck Nats",
+        "body": "How do we do the thinking so that the customer can focus on making decisions?",
+        "completed": false
+    },
+    {
+        "body": "The effort required to use a product should never exceed the effort necessary to accomplish what the user came to do.",
         "completed": false
     }
 ]
