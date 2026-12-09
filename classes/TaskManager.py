@@ -25,7 +25,7 @@ class TaskManager:
         try:
             with open(self.filename,"r") as f:
                 if((Path(self.filename).stat().st_size) == 0):
-                    print("You have no tasks")
+                    print("File is empty")
                 else:
                     self.tasks = [Task(**d) for d in json.load(f)]
                     self._no_of_tasks = len(self.tasks)

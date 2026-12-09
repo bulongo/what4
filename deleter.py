@@ -13,10 +13,10 @@ def deleter(Tasks):
     task_number = input("Enter task number or enter 'A' to delete 'ALL TASKS': ")
     if(task_number == "A" or task_number == "a"):
         final_choice = input("ARE YOU SURE?!(y/n)")
-        if(final_choice == "Y" or final_choice == "y"):
+        if(final_choice.capitalize() == "Y"):
             with open(".backup_tasks.json","w",encoding="utf-8") as b:
                 json.dump(all_tasks,b)
-                print('Your tasks have been backed up at .backup_tasks.json')
+                print(f'Your tasks have been backed up as {b}')
                 all_tasks = []
                 with open("tasks.json","w",encoding="utf-8") as f:
                     json.dump(all_tasks,f)
