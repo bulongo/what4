@@ -30,6 +30,7 @@ def show_tasks(Tasks):
                 print(f"    state: pending")
             else:
                 print(f"    state: complete")
+            print(f"    created on: {task['date_created']}")
             print("")
         print("##############################")
         print("")
