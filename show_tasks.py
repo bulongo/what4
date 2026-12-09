@@ -34,6 +34,3 @@ def show_tasks(Tasks):
         print("##############################")
         print("")
 
-if(sys.argv[1] == "show"):
-    Tasks = []
-    show_tasks(Tasks)
