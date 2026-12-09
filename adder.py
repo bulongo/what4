@@ -29,7 +29,7 @@ def adder(Tasks):
                     else:
                         saved_tasks.append(data[i])
                         with open("tasks.json","w",encoding="utf-8") as g:
-                            json.dump(saved_tasks,g, indent=4)
+                            json.dump(saved_tasks,g, indent=4,default=str)
                 exiter()
             else:
                 exit()

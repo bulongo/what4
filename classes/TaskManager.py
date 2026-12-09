@@ -24,7 +24,10 @@ class TaskManager:
     def load(self):
         try:
             with open(self.filename,"r") as f:
-                self.tasks = [Task(**d) for d in json.load(f)]
-                self._no_of_tasks = len(self.tasks)
+                if((Path(self.filename).stat().st_size) == 0):
+                    print("You have no tasks")
+                else:
+                    self.tasks = [Task(**d) for d in json.load(f)]
+                    self._no_of_tasks = len(self.tasks)
         except FileNotFoundError:
             self.tasks = []

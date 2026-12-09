@@ -1,5 +1,5 @@
 def action_selector(Tasks):
-        action = input("Would you like to (A)dd a task, (E)dit, (V)iew, (D)elete or e(X)it?: ")
+        action = input("(A)dd a task, (E)dit, (V)iew, (D)elete or e(X)it?: ")
         if(action == "A" or action =="a"):
             from adder import adder
             adder(Tasks)
