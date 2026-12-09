@@ -1,3 +1,6 @@
+# Remember to put delete all, but back them up somewhere and the after a while delete. 
+# But also ask user if they are sure before deleting
+
 import json
 from show_tasks import show_tasks
 from load_tasks import load_tasks
