@@ -20,14 +20,10 @@ args = parser.parse_args()
 
 print("WHAT4")
 manager = TaskManager()
-Tasks = list(manager.tasks)
 
-print(Tasks)
 
-show_tasks(Tasks)
-
-# if(args.action == "show"):
-#     show_tasks(Tasks)
-#     action_selector(Tasks)
-#
-# action_selector(Tasks)
+if(args.action == "show"):
+    show_tasks(manager.saved_tasks)
+    action_selector(manager)
+else:
+    action_selector(manager)
