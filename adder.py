@@ -1,6 +1,5 @@
 import json
 from dataclasses import asdict
-from load_tasks import load_tasks
 from classes.Task import Task
 from functions.clear import clear
 from functions.exiter import exiter
@@ -22,7 +21,7 @@ def adder(Tasks):
             if(save_and_exit == 'y'):
                 data = [{**asdict(t)} for t in Tasks]
                 # saved_tasks.append(data)
-                saved_tasks = load_tasks()
+                # saved_tasks = Tasks
                 for i in range(len(data)):
                     if(data == []):
                         print("There is nothing to add")

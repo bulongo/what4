@@ -9,7 +9,7 @@ from classes import TaskManager,Task
 
 from action_selector import action_selector
 # from save_tasks import save_tasks
-# from show_tasks import show_tasks
+from show_tasks import show_tasks
 Tasks = []
 
 parser = argparse.ArgumentParser()
@@ -20,12 +20,14 @@ args = parser.parse_args()
 
 print("WHAT4")
 manager = TaskManager()
+Tasks = list(manager.tasks)
 
-manager.show()
+print(Tasks)
 
+show_tasks(Tasks)
 
 # if(args.action == "show"):
-#     show_tasks(manager.tasks)
+#     show_tasks(Tasks)
 #     action_selector(Tasks)
-# else:
-#     action_selector(Tasks)
+#
+# action_selector(Tasks)

@@ -7,6 +7,7 @@ class TaskManager:
         self.filename = filename
         self.tasks = []
         self.load()
+        # self._no_of_tasks = len(self.tasks)
 
     def add(self,task):
         print(f"are you sure you want to {task}?")
@@ -28,6 +29,5 @@ class TaskManager:
                     print("File is empty")
                 else:
                     self.tasks = [Task(**d) for d in json.load(f)]
-                    self._no_of_tasks = len(self.tasks)
         except FileNotFoundError:
             self.tasks = []

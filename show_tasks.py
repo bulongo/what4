@@ -1,12 +1,9 @@
 import sys
-from load_tasks import load_tasks
 from adder import adder
 
 
 def show_tasks(Tasks):
-    saved_tasks = load_tasks()
-
-    if(saved_tasks == []):
+    if(Tasks == []):
         print("You have no tasks in your tasks list.")
         ans = input("Would you like to add tasks?(y/n): ")
         if(ans == "y"):
@@ -24,14 +21,14 @@ def show_tasks(Tasks):
         elif(len(Tasks) == 1):
             print(f"---- YOU CURRENTLY HAVE {len(Tasks)} TASKS ----")
         print("")
-        for index,task in enumerate(saved_tasks):
-            print(f"{index + 1} - {task["body"]}")
-            if(task["completed"] == False):
-                print(f"    state: pending")
-            else:
-                print(f"    state: complete")
-            print(f"    created on: {task['date_created']}")
+        for index,task in enumerate(Tasks):
+            print(task)
+            # print(f"{index + 1} - {task["body"]}")
+            # if(task["completed"] == False):
+            #     print(f"    state: pending")
+            # else:
+            #     print(f"    state: complete")
+            # print(f"    created on: {task['date_created']}")
             print("")
         print("##############################")
         print("")
-
