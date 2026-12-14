@@ -40,7 +40,16 @@ class TaskManager:
         return "Let's delete this"
 
     def edit(self):
-        return "which one will we edit now"
+        print("") 
+        print("You are now in EDIT mode.")
+        all_tasks = self.saved_tasks
+        task_number = int(input("Select task(by number) that you would like to edit: "))
+        print(all_tasks[task_number - 1])
+        new_task = input("What would you like to change it to?: ")
+        all_tasks[task_number - 1]["body"] = new_task
+        with open("tasks.json", "w", encoding="utf-8") as f:
+            json.dump(all_tasks,f,indent=4)
+        print(f"Task saved")
 
     def save(self):
         return "saving the file"

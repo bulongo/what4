@@ -3,16 +3,14 @@ def action_selector(manager):
         if(action == "A" or action =="a"):
             manager.add()
         elif(action == "E" or action == "e"):
-            from editor import editor
-            editor(Tasks)
+            manager.edit()
         elif(action == "V" or action == "v"):
+            # will change this to just be in the class TaskManager
             from show_tasks import show_tasks
             show_tasks(manager.tasks)
             action_selector(Tasks)
         elif(action == "D" or action == "d"):
-            from deleter import deleter
-            deleter(Tasks)
+            manager.delete()
         elif(action == "X" or action == "x"):
             from functions.exiter import exiter
             exiter()
-
