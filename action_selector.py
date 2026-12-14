@@ -7,8 +7,8 @@ def action_selector(manager):
         elif(action == "V" or action == "v"):
             # will change this to just be in the class TaskManager
             from show_tasks import show_tasks
-            show_tasks(manager.tasks)
-            action_selector(Tasks)
+            show_tasks(manager.saved_tasks)
+            action_selector(manager)
         elif(action == "D" or action == "d"):
             manager.delete()
         elif(action == "X" or action == "x"):

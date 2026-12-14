@@ -1,6 +1,4 @@
 import sys
-from adder import adder
-
 
 def show_tasks(Tasks):
     # if(Tasks == []):

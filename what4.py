@@ -8,7 +8,6 @@ from dataclasses import dataclass, asdict
 from classes import TaskManager,Task
 
 from action_selector import action_selector
-# from save_tasks import save_tasks
 from show_tasks import show_tasks
 Tasks = []
 
@@ -21,9 +20,11 @@ args = parser.parse_args()
 print("WHAT4")
 manager = TaskManager()
 
+print(manager.__repr__())
+
 
 if(args.action == "show"):
     show_tasks(manager.saved_tasks)
-    action_selector(manager)
+    # action_selector(manager)
 else:
     action_selector(manager)

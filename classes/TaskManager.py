@@ -34,10 +34,6 @@ class TaskManager:
         else:
             print("Invalid option. please choose between 'y' and 'n': ")
             print(self.tasks)
-        return "We are adding to the dic"
-
-    def delete(self):
-        return "Let's delete this"
 
     def edit(self):
         print("") 
@@ -51,8 +47,35 @@ class TaskManager:
             json.dump(all_tasks,f,indent=4)
         print(f"Task saved")
 
-    def save(self):
-        return "saving the file"
+    def delete(self):
+        print("You are in DELETE mode")
+        # show_tasks(Tasks)
+        all_tasks = self.saved_tasks
+        task_number = input("Enter task number or enter 'A' to delete 'ALL TASKS': ")
+        if(task_number == "A" or task_number == "a"):
+            final_choice = input("ARE YOU SURE?!(y/n)")
+            if(final_choice.capitalize() == "Y"):
+                with open(".backup_tasks.json","w",encoding="utf-8") as b:
+                    json.dump(all_tasks,b)
+                    print(f'Your tasks have been backed up to {b.name}')
+                    all_tasks = []
+                    with open("tasks.json","w",encoding="utf-8") as f:
+                        json.dump(all_tasks,f)
+            # return
+        else:
+            task_number = int(task_number)
+            all_tasks.remove(all_tasks[task_number - 1])
+            with open("tasks.json", "w", encoding="utf-8") as f:
+                json.dump(all_tasks,f,indent=4)
+            print(f"Tasks updated")
+            # show_tasks(Tasks)
+            back_to_app = input("Would you like to continue(y) or quit(n)?: ")
+            if(back_to_app == "y" or back_to_app == "Y"):
+                from action_selector import action_selector
+                action_selector(self)
+            else:
+                from functions.exiter import exiter
+                exiter()
 
     def load(self):
         try:
