@@ -51,6 +51,7 @@ class TaskManager:
         print("You are in DELETE mode")
         # show_tasks(Tasks)
         all_tasks = self.saved_tasks
+        ## DELETE ALL TASKS
         task_number = input("Enter task number or enter 'A' to delete 'ALL TASKS': ")
         if(task_number == "A" or task_number == "a"):
             final_choice = input("ARE YOU SURE?!(y/n)")
@@ -63,6 +64,7 @@ class TaskManager:
                         json.dump(all_tasks,f)
             # return
         else:
+        ## DELETE ONE TASK
             task_number = int(task_number)
             all_tasks.remove(all_tasks[task_number - 1])
             with open("tasks.json", "w", encoding="utf-8") as f:
